@@ -6,7 +6,7 @@
 
 resource "azurerm_communication_service" "this" {
   name                = var.name
-  resource_group_name = data.azurerm_resource_group.this.nam
+  resource_group_name = data.azurerm_resource_group.this.name
   data_location       = var.data_location
 
   tags = merge(local.metadata.tags, var.tags)
